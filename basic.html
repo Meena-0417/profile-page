@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meena's Profile</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            margin: 20px auto;
+            max-width: 600px;
+            padding: 20px;
+        }
+        
+        .profile-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #4a6fa5;
+            margin-bottom: 20px;
+        }
+        
+        h1 {
+            color: #4a6fa5;
+            margin-bottom: 15px;
+        }
+        
+        .bio {
+            margin-bottom: 25px;
+        }
+        
+        .contact-btn {
+            background: #4a6fa5;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-bottom: 20px;
+        }
+        
+        .social-links a {
+            color: #4a6fa5;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-card">
+        <img src="https://images.unsplash.com/photo-1571171637578-41bc2dd41cd2?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=80" 
+             alt="Web Developer Profile" 
+             class="profile-img">
+        
+        <h1>Meena Amaravadhi</h1>
+        
+        <p class="bio">
+            Hello! I'm a passionate web developer with experience in HTML, CSS, and JavaScript. 
+            I love creating clean, functional websites that provide great user experiences.
+        </p>
+        
+        <button class="contact-btn" id="contactBtn">Contact Me</button>
+        
+        <div class="social-links">
+            <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+            <a href="https://github.com" target="_blank">GitHub</a>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById("contactBtn").onclick = function() {
+            alert("Thanks for reaching out! You can email me at amaravadhimeena04@gmail.com");
+        };
+    </script>
+</body>
+</html>
